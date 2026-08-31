@@ -1,0 +1,219 @@
+lsoa21cd,lsoa21nm,population,nearest_rail_station,distance_to_station_m,rail_accessibility_band,nearest_bus_stop,distance_to_bus_m,bus_accessibility_band,multimodal_score,total_households,no_car_households,no_car_pct,priority_score,priority_band
+W01001694,Cardiff 036A,1998,Cardiff Queen Street,1006.1,Moderate,Clifton Street,179.8,High,3.5,885.0,431.0,48.7,7.5,Very High
+W01001695,Cardiff 036B,3991,Cardiff Queen Street,284.2,Very High,Cardiff Prison,165.0,High,4.5,747.0,430.0,57.6,6.5,High
+W01001696,Cardiff 036C,1539,Cardiff Queen Street,732.0,High,Constellation Street,88.6,Very High,4.5,669.0,332.0,49.6,6.5,High
+W01001697,Cardiff 036D,1983,Cardiff Queen Street,1685.7,Moderate,Spring Gardens Terrace,36.7,Very High,4.0,865.0,332.0,38.4,6.0,Moderate
+W01001698,Cardiff 036E,2098,Cardiff Queen Street,1362.6,Moderate,Richards Terrace,106.6,High,3.5,947.0,454.0,47.9,7.5,Very High
+W01001699,Cardiff 049A,2530,Cardiff Bay,334.9,Very High,South Loudon Place,108.4,High,4.5,1031.0,505.0,49.0,6.5,High
+W01001702,Cardiff 045A,1777,Waun-gron Park,3161.5,Very Low,Farmhouse Way,199.2,High,2.5,737.0,142.0,19.3,5.5,Moderate
+W01001703,Cardiff 045B,1227,Waun-gron Park,2151.7,Low,Prendergast Place,108.5,High,3.0,487.0,145.0,29.8,6.0,Moderate
+W01001704,Cardiff 041A,1670,Waun-gron Park,1686.0,Moderate,Distribution Centre,80.4,Very High,4.0,627.0,258.0,41.1,7.0,High
+W01001705,Cardiff 045C,1947,Waun-gron Park,2727.1,Low,Cwrt-Yr-Ala Road,165.4,High,3.0,781.0,211.0,27.0,6.0,Moderate
+W01001706,Cardiff 041B,1394,Waun-gron Park,982.7,High,Windway Road,538.1,Low,3.0,590.0,144.0,24.4,6.0,Moderate
+W01001707,Cardiff 041C,2036,Waun-gron Park,1357.5,Moderate,Trelai School,6.0,Very High,4.0,808.0,239.0,29.6,5.0,Low
+W01001708,Cardiff 045D,1645,Waun-gron Park,2213.9,Low,Caerau Road,109.9,High,3.0,733.0,295.0,40.2,8.0,Very High
+W01001710,Cardiff 040B,1867,Ninian Park,710.2,High,Radnor Court,154.5,High,4.0,803.0,262.0,32.6,6.0,Moderate
+W01001711,Cardiff 040C,2098,Ninian Park,510.1,High,Hadfield Road,68.3,Very High,4.5,876.0,289.0,33.0,5.5,Moderate
+W01001712,Cardiff 040D,1454,Ninian Park,806.3,High,Carmarthen Street,171.2,High,4.0,713.0,214.0,30.0,5.0,Low
+W01001713,Cardiff 040E,1728,Ninian Park,345.9,Very High,Canton Chapter Arts Centre,212.8,High,4.5,772.0,236.0,30.6,5.5,Moderate
+W01001714,Cardiff 035A,1568,Waun-gron Park,786.7,High,Chargot Road,197.5,High,4.0,608.0,83.0,13.7,4.0,Very Low
+W01001715,Cardiff 035B,1552,Ninian Park,1273.0,Moderate,Dulwich House,167.2,High,3.5,794.0,211.0,26.6,5.5,Moderate
+W01001716,Cardiff 035C,1278,Waun-gron Park,430.2,Very High,Ely Bridge,142.7,High,4.5,540.0,98.0,18.1,3.5,Very Low
+W01001717,Cardiff 035D,1539,Waun-gron Park,1161.4,Moderate,Fern Street,101.3,High,3.5,743.0,204.0,27.5,5.5,Moderate
+W01001718,Cardiff 028A,1762,Cathays,905.7,High,Monthermer Road,173.5,High,4.0,622.0,207.0,33.3,6.0,Moderate
+W01001719,Cardiff 028B,2014,Cathays,984.7,High,Gelligaer Gardens,80.6,Very High,4.5,566.0,141.0,24.9,4.5,Low
+W01001720,Cardiff 028C,2238,Cathays,640.7,High,Monthermer Road,129.8,High,4.0,648.0,240.0,37.0,6.0,Moderate
+W01001721,Cardiff 032A,2893,Cathays,595.6,High,Colum Road,51.5,Very High,4.5,573.0,279.0,48.7,6.5,High
+W01001722,Cardiff 028D,1760,Cathays,647.7,High,Minny Street,126.8,High,4.0,526.0,194.0,36.9,6.0,Moderate
+W01001724,Cardiff 032C,2406,Cathays,440.3,Very High,Woodville Road,173.5,High,4.5,609.0,188.0,30.9,5.5,Moderate
+W01001725,Cardiff 032D,2312,Cathays,184.2,Very High,Mundy Place,91.6,Very High,5.0,522.0,192.0,36.8,5.0,Low
+W01001726,Cardiff 028E,1794,Cathays,1291.5,Moderate,Heath Hotel,214.8,High,3.5,548.0,147.0,26.8,5.5,Moderate
+W01001727,Cardiff 014A,1214,Taffs Well,4564.6,Very Low,Queen Charlotte Drive,131.8,High,2.5,512.0,38.0,7.4,4.5,Low
+W01001728,Cardiff 014B,1417,Pontyclun,4751.4,Very Low,Maes-yr-Onnen,125.3,High,2.5,595.0,30.0,5.0,4.5,Low
+W01001729,Cardiff 014C,2898,Radyr,2870.2,Low,St Fagans Terminus,608.7,Low,2.0,1169.0,59.0,5.0,5.0,Low
+W01001730,Cardiff 008A,1535,Heath High Level,1543.8,Moderate,Westminster Crescent,219.1,High,3.5,630.0,63.0,10.0,3.5,Very Low
+W01001731,Cardiff 008B,1482,Heath High Level,867.3,High,Berrymead Road,93.5,Very High,4.5,532.0,35.0,6.6,2.5,Very Low
+W01001732,Cardiff 019A,1738,Heath High Level,533.9,High,Celyn Avenue,219.4,High,4.0,671.0,74.0,11.0,4.0,Very Low
+W01001733,Cardiff 019B,1501,Heath High Level,1250.0,Moderate,Celyn Avenue,63.6,Very High,4.0,564.0,97.0,17.2,4.0,Very Low
+W01001734,Cardiff 019C,1602,Heath Low Level,468.8,Very High,Jellicoe Gardens,72.5,Very High,5.0,588.0,51.0,8.7,2.0,Very Low
+W01001735,Cardiff 019D,2042,Heath Low Level,1006.0,Moderate,Lakeside Drive,114.1,High,3.5,610.0,71.0,11.6,4.5,Low
+W01001736,Cardiff 008C,1491,Llanishen,1258.8,Moderate,Westminster Drive,130.6,High,3.5,592.0,60.0,10.1,4.5,Low
+W01001737,Cardiff 039A,1634,Waun-gron Park,1230.4,Moderate,Plymouth Wood Road,57.6,Very High,4.0,631.0,262.0,41.5,7.0,High
+W01001738,Cardiff 039B,1446,Waun-gron Park,2099.8,Low,Cadvan Road,48.1,Very High,3.5,517.0,199.0,38.5,6.5,High
+W01001739,Cardiff 039C,1508,Waun-gron Park,1569.4,Moderate,Baptist Church,62.7,Very High,4.0,551.0,217.0,39.4,6.0,Moderate
+W01001740,Cardiff 039D,1533,Waun-gron Park,1599.2,Moderate,Red House Road,175.8,High,3.5,680.0,293.0,43.1,7.5,Very High
+W01001741,Cardiff 039E,1689,Waun-gron Park,2063.6,Low,St Francis School,111.6,High,3.0,608.0,267.0,43.9,8.0,Very High
+W01001742,Cardiff 043A,1601,Waun-gron Park,2315.0,Low,Foxglove Close,146.8,High,3.0,645.0,253.0,39.2,7.0,High
+W01001743,Cardiff 043B,1459,Waun-gron Park,3328.0,Very Low,Nant-y-Drope,62.4,Very High,3.0,641.0,108.0,16.8,5.0,Low
+W01001744,Cardiff 043C,1748,Waun-gron Park,2970.6,Low,Green Farm Close,57.7,Very High,3.5,759.0,291.0,38.3,6.5,High
+W01001745,Cardiff 043D,1266,Waun-gron Park,3624.9,Very Low,Llanover Road,338.2,Moderate,2.0,547.0,63.0,11.5,6.0,Moderate
+W01001746,Cardiff 041D,1544,Waun-gron Park,773.7,High,Pendoylan Court,39.3,Very High,4.5,656.0,265.0,40.4,6.5,High
+W01001747,Cardiff 027A,1670,Danescourt,633.9,High,Cosheston Close,130.5,High,4.0,828.0,135.0,16.3,4.0,Very Low
+W01001748,Cardiff 027B,1566,Danescourt,639.4,High,Peter Lea Primary,114.3,High,4.0,646.0,173.0,26.8,5.0,Low
+W01001749,Cardiff 027C,1542,Danescourt,1338.4,Moderate,Ashcroft Crescent,112.7,High,3.5,671.0,184.0,27.4,5.5,Moderate
+W01001750,Cardiff 031A,1603,Fairwater,517.4,High,Poplar Road,179.0,High,4.0,826.0,349.0,42.3,7.0,High
+W01001751,Cardiff 027D,1863,Fairwater,1176.6,Moderate,Beechley Drive,114.7,High,3.5,819.0,332.0,40.5,7.5,Very High
+W01001752,Cardiff 031B,1586,Fairwater,824.7,High,Bwlch Road,136.0,High,4.0,660.0,91.0,13.8,4.0,Very Low
+W01001753,Cardiff 031C,1629,Fairwater,1352.1,Moderate,Forest View,42.3,Very High,4.0,636.0,195.0,30.7,6.0,Moderate
+W01001754,Cardiff 031D,1606,Waun-gron Park,293.3,Very High,Norbury Road,162.7,High,4.5,794.0,183.0,23.0,4.5,Low
+W01001755,Cardiff 025A,1494,Cathays,1528.9,Moderate,Companies House,200.8,High,3.5,635.0,152.0,23.9,5.5,Moderate
+W01001756,Cardiff 025B,4266,Cathays,1888.4,Moderate,Wyfan Place,131.0,High,3.5,622.0,185.0,29.7,5.5,Moderate
+W01001757,Cardiff 025C,1456,Heath Low Level,1551.5,Moderate,Flaxland Avenue,19.3,Very High,4.0,598.0,178.0,29.8,5.0,Low
+W01001758,Cardiff 025D,2199,Heath Low Level,1472.3,Moderate,Inglefield Ave,210.2,High,3.5,655.0,158.0,24.1,5.5,Moderate
+W01001759,Cardiff 046A,1591,Grangetown (Cardiff),551.6,High,Bessemer Road,130.1,High,4.0,695.0,167.0,24.0,5.0,Low
+W01001760,Cardiff 046B,1662,Cardiff Bay,795.0,High,Horle Close,25.5,Very High,4.5,677.0,203.0,30.0,4.5,Low
+W01001761,Cardiff 046C,1778,Grangetown (Cardiff),393.3,Very High,St Fagans Street,30.7,Very High,5.0,685.0,265.0,38.7,5.0,Low
+W01001762,Cardiff 046D,1841,Grangetown (Cardiff),675.1,High,Earl Street,66.6,Very High,4.5,711.0,281.0,39.5,5.5,Moderate
+W01001764,Cardiff 044A,2015,Cardiff Central,565.2,High,Clare Road,14.0,Very High,4.5,595.0,224.0,37.6,5.5,Moderate
+W01001765,Cardiff 044B,1471,Grangetown (Cardiff),564.2,High,Cymmer Street,137.6,High,4.0,519.0,173.0,33.3,6.0,Moderate
+W01001766,Cardiff 044C,1690,Grangetown (Cardiff),573.1,High,Hereford Street,64.2,Very High,4.5,695.0,283.0,40.7,6.5,High
+W01001767,Cardiff 044D,1809,Grangetown (Cardiff),261.7,Very High,North Clive Street,151.5,High,4.5,740.0,290.0,39.2,5.5,Moderate
+W01001768,Cardiff 044E,1667,Grangetown (Cardiff),379.3,Very High,Cymmer Street,57.4,Very High,5.0,524.0,161.0,30.7,5.0,Low
+W01001769,Cardiff 018A,1593,Heath High Level,401.4,Very High,St Denis Road,205.6,High,4.5,615.0,48.0,7.8,2.5,Very Low
+W01001770,Cardiff 018B,1041,Heath Low Level,728.6,High,Heathmead,191.4,High,4.0,491.0,117.0,23.8,5.0,Low
+W01001771,Cardiff 018C,1662,Ty Glas,391.6,Very High,St Malo Road,128.3,High,4.5,676.0,79.0,11.7,3.5,Very Low
+W01001772,Cardiff 021A,1399,Rhiwbina,733.0,High,Manor Rise,164.8,High,4.0,590.0,69.0,11.7,4.0,Very Low
+W01001773,Cardiff 012A,2570,Birchgrove,469.1,Very High,Caerphilly Road Aldi,86.4,Very High,5.0,1045.0,165.0,15.8,3.0,Very Low
+W01001774,Cardiff 018D,1401,Ty Glas,979.3,High,St Ambrose Road,37.5,Very High,4.5,532.0,38.0,7.1,2.5,Very Low
+W01001775,Cardiff 021B,1630,Birchgrove,1028.0,Moderate,Pantbach Avenue,74.8,Very High,4.0,704.0,122.0,17.3,4.0,Very Low
+W01001776,Cardiff 021C,1305,Heath Low Level,1294.7,Moderate,Rhydhelig Ave,162.0,High,3.5,518.0,61.0,11.8,4.5,Low
+W01001777,Cardiff 001A,1756,Lisvane & Thornhill,1474.4,Moderate,St Denys Church,434.2,Moderate,3.0,708.0,40.0,5.6,4.0,Very Low
+W01001778,Cardiff 001B,1745,Lisvane & Thornhill,640.3,High,Old Cottage,570.0,Low,3.0,690.0,39.0,5.7,4.0,Very Low
+W01001779,Cardiff 026A,1508,Fairwater,535.4,High,Llandaff Chase,108.4,High,4.0,663.0,105.0,15.8,4.0,Very Low
+W01001780,Cardiff 026B,1623,Danescourt,183.8,Very High,Llantrisant Rise,200.9,High,4.5,609.0,73.0,12.0,3.5,Very Low
+W01001781,Cardiff 026C,1667,Waun-gron Park,1069.7,Moderate,Western Avenue,91.9,Very High,4.0,822.0,195.0,23.7,5.0,Low
+W01001782,Cardiff 026D,1460,Waun-gron Park,324.1,Very High,Insole Place,152.8,High,4.5,587.0,50.0,8.5,2.5,Very Low
+W01001783,Cardiff 026E,1213,Danescourt,827.3,High,Radyr Court,289.2,Moderate,3.5,502.0,44.0,8.8,3.5,Very Low
+W01001784,Cardiff 026F,1307,Danescourt,386.9,Very High,Burne Jones Close,184.8,High,4.5,575.0,88.0,15.3,3.5,Very Low
+W01001785,Cardiff 023A,1204,Llandaf,1048.2,Moderate,Heol Amlwch,132.7,High,3.5,481.0,142.0,29.5,5.5,Moderate
+W01001786,Cardiff 023B,1492,Danescourt,789.0,High,Whitefield Road,122.9,High,4.0,624.0,126.0,20.2,5.0,Low
+W01001787,Cardiff 023C,1374,Llandaf,1638.3,Moderate,Kemys Place,91.3,Very High,4.0,538.0,141.0,26.2,5.0,Low
+W01001788,Cardiff 023D,1601,Llandaf,1551.7,Moderate,Gabalfa Avenue,125.1,High,3.5,627.0,189.0,30.1,6.5,High
+W01001789,Cardiff 023E,1535,Llandaf,282.5,Very High,Ty Mawr Villas,140.4,High,4.5,726.0,161.0,22.2,4.5,Low
+W01001790,Cardiff 023F,1219,Llandaf,533.9,High,Caldy Road,137.6,High,4.0,482.0,99.0,20.5,5.0,Low
+W01001791,Cardiff 005A,1824,Llanishen,555.5,High,Usk Road,106.9,High,4.0,851.0,202.0,23.7,5.0,Low
+W01001792,Cardiff 005B,1612,Ty Glas,680.3,High,Heol Merlin,12.8,Very High,4.5,687.0,154.0,22.4,4.5,Low
+W01001793,Cardiff 002A,1357,Lisvane & Thornhill,570.4,High,Heol Y Barcud,82.3,Very High,4.5,569.0,43.0,7.6,2.5,Very Low
+W01001794,Cardiff 001C,1341,Lisvane & Thornhill,364.7,Very High,Excalibur Drive,185.4,High,4.5,612.0,65.0,10.6,3.5,Very Low
+W01001795,Cardiff 002B,1517,Lisvane & Thornhill,1093.7,Moderate,Glenmount Way,210.2,High,3.5,655.0,62.0,9.5,3.5,Very Low
+W01001796,Cardiff 002C,1422,Lisvane & Thornhill,915.9,High,Sainsbury's,107.1,High,4.0,645.0,91.0,14.1,4.0,Very Low
+W01001797,Cardiff 005C,1436,Llanishen,524.8,High,Llanon Road,77.2,Very High,4.5,603.0,86.0,14.3,3.5,Very Low
+W01001798,Cardiff 002D,1405,Lisvane & Thornhill,1463.5,Moderate,Pendragon Close,164.8,High,3.5,651.0,90.0,13.8,4.5,Low
+W01001799,Cardiff 001D,1254,Llanishen,245.9,Very High,Lisvane Road,101.3,High,4.5,518.0,61.0,11.8,3.5,Very Low
+W01001800,Cardiff 005D,1419,Llanishen,917.1,High,Newborough Avenue,218.8,High,4.0,640.0,200.0,31.2,6.0,Moderate
+W01001802,Cardiff 007A,1711,Heath High Level,4506.0,Very Low,Elgar Crescent,147.7,High,2.5,742.0,213.0,28.7,6.5,High
+W01001803,Cardiff 015A,1678,Heath High Level,4013.2,Very Low,Bideford Road,24.3,Very High,3.0,700.0,226.0,32.3,7.0,High
+W01001804,Cardiff 015B,1584,Heath High Level,3802.6,Very Low,Laureate Close,206.0,High,2.5,628.0,183.0,29.1,6.5,High
+W01001805,Cardiff 015C,1548,Heath High Level,3485.5,Very Low,Ball Lane,153.1,High,2.5,670.0,175.0,26.1,6.5,High
+W01001806,Cardiff 015D,1720,Heath High Level,3170.5,Very Low,Ysgol Bro Eirwg,148.8,High,2.5,812.0,220.0,27.1,6.5,High
+W01001807,Cardiff 007B,1640,Llanishen,4252.1,Very Low,Arnold Avenue,95.8,Very High,3.0,620.0,219.0,35.3,7.0,High
+W01001808,Cardiff 007C,1720,Llanishen,3888.9,Very Low,Shaw Close,74.3,Very High,3.0,637.0,238.0,37.4,7.0,High
+W01001809,Cardiff 017A,1218,Heath High Level,1492.7,Moderate,Glenwood,148.6,High,3.5,533.0,131.0,24.6,5.5,Moderate
+W01001810,Cardiff 017B,1729,Heath High Level,2129.8,Low,Coed-Y-Gores,54.8,Very High,3.5,632.0,197.0,31.2,6.5,High
+W01001811,Cardiff 009A,1583,Heath High Level,2728.9,Low,Coed-Y-Gores,232.3,High,3.0,547.0,180.0,32.9,7.0,High
+W01001812,Cardiff 017C,1278,Heath High Level,1740.4,Moderate,Glenwood,151.0,High,3.5,478.0,90.0,18.8,4.5,Low
+W01001813,Cardiff 017D,1833,Heath High Level,2052.9,Low,Maelfa,71.9,Very High,3.5,784.0,305.0,38.9,6.5,High
+W01001814,Cardiff 017E,1441,Heath Low Level,2050.5,Low,Wellwood,117.5,High,3.0,687.0,179.0,26.1,6.0,Moderate
+W01001815,Cardiff 008D,1384,Llanishen,1956.0,Moderate,Llwyn Castan,80.1,Very High,4.0,542.0,63.0,11.6,4.0,Very Low
+W01001816,Cardiff 009B,2778,Llanishen,2814.3,Low,St Bernardettes,138.0,High,3.0,1100.0,259.0,23.5,6.0,Moderate
+W01001817,Cardiff 009C,1375,Llanishen,2330.7,Low,Glyn Eiddw,207.8,High,3.0,582.0,89.0,15.3,5.0,Low
+W01001818,Cardiff 009D,1580,Heath High Level,2148.8,Low,Glyncoed School,207.1,High,3.0,624.0,105.0,16.8,5.0,Low
+W01001819,Cardiff 014D,2373,Taffs Well,2488.4,Low,Pentyrch War Memorial,186.3,High,3.0,965.0,83.0,8.6,4.0,Very Low
+W01001820,Cardiff 006A,1194,Taffs Well,807.3,High,School House,240.0,High,4.0,516.0,58.0,11.2,4.0,Very Low
+W01001821,Cardiff 024A,1712,Cathays,1795.6,Moderate,Glenside Court,93.7,Very High,4.0,551.0,137.0,24.9,5.0,Low
+W01001822,Cardiff 029A,1864,Cathays,2448.4,Low,Howardian Close,333.6,Moderate,2.5,808.0,166.0,20.5,6.5,High
+W01001823,Cardiff 029B,1280,Cathays,1633.1,Moderate,Ilton Road,106.5,High,3.5,514.0,71.0,13.8,4.5,Low
+W01001824,Cardiff 029C,1548,Cathays,1427.8,Moderate,Marlborough Sch,70.0,Very High,4.0,725.0,264.0,36.4,6.0,Moderate
+W01001825,Cardiff 029D,1981,Cardiff Queen Street,2182.0,Low,Sainsbury's,186.3,High,3.0,869.0,219.0,25.2,6.0,Moderate
+W01001826,Cardiff 024B,1370,Heath Low Level,1989.5,Moderate,Lothian Cres,18.5,Very High,4.0,547.0,68.0,12.4,4.0,Very Low
+W01001827,Cardiff 024C,1643,Heath Low Level,1534.7,Moderate,Eskdale Close,142.5,High,3.5,630.0,66.0,10.5,4.5,Low
+W01001828,Cardiff 024D,1513,Heath Low Level,2589.8,Low,Llanedeyrn Road,249.5,High,3.0,633.0,70.0,11.1,5.0,Low
+W01001829,Cardiff 033A,1992,Cathays,702.3,High,Northcote Lane,130.4,High,4.0,719.0,324.0,45.1,7.0,High
+W01001830,Cardiff 033B,1625,Cathays,1212.2,Moderate,Claude Hotel,138.6,High,3.5,890.0,455.0,51.1,7.5,Very High
+W01001831,Cardiff 030A,1496,Cathays,1006.1,Moderate,Angus Street,22.3,Very High,4.0,656.0,211.0,32.2,6.0,Moderate
+W01001832,Cardiff 033C,1771,Cathays,534.5,High,Lowther Road,50.6,Very High,4.5,806.0,449.0,55.7,6.5,High
+W01001833,Cardiff 033D,1539,Cardiff Queen Street,1249.5,Moderate,Roath Court Road,87.8,Very High,4.0,698.0,231.0,33.1,6.0,Moderate
+W01001834,Cardiff 033E,1649,Cardiff Queen Street,881.6,High,Talworth Street,180.0,High,4.0,714.0,288.0,40.3,7.0,High
+W01001835,Cardiff 033F,2180,Cardiff Queen Street,566.0,High,The Parade,51.1,Very High,4.5,978.0,575.0,58.8,6.5,High
+W01001836,Cardiff 030B,1328,Cathays,1304.2,Moderate,Alder Road,35.1,Very High,4.0,525.0,151.0,28.8,5.0,Low
+W01001837,Cardiff 030C,1470,Cathays,860.9,High,Dalcross Street,41.8,Very High,4.5,513.0,189.0,36.8,5.5,Moderate
+W01001838,Cardiff 030D,1633,Cathays,1090.7,Moderate,Pen-y-wain Place,167.0,High,3.5,624.0,163.0,26.1,5.5,Moderate
+W01001839,Cardiff 030E,1588,Cathays,847.2,High,Royal George Hotel,181.6,High,4.0,604.0,198.0,32.8,6.0,Moderate
+W01001840,Cardiff 007D,1927,Llanishen,4979.1,Very Low,Llaneirwg Way,190.8,High,2.5,881.0,238.0,27.0,6.5,High
+W01001841,Cardiff 003A,1914,Llanishen,2226.3,Low,Clos Cwm Du,531.5,Low,2.0,747.0,40.0,5.4,5.0,Low
+W01001842,Cardiff 003B,1787,Lisvane & Thornhill,3365.7,Very Low,Malthouse Avenue,565.1,Low,1.5,731.0,49.0,6.7,5.5,Moderate
+W01001844,Cardiff 003D,1886,Llanishen,2762.3,Low,The Farthings,59.3,Very High,3.5,852.0,105.0,12.3,4.5,Low
+W01001846,Cardiff 006C,1742,Taffs Well,1630.8,Moderate,Ffordd y Berllan,84.1,Very High,4.0,651.0,38.0,5.8,3.0,Very Low
+W01001847,Cardiff 006D,1543,Radyr,1262.3,Moderate,Ael y Bryn,86.4,Very High,4.0,640.0,35.0,5.5,3.0,Very Low
+W01001848,Cardiff 012B,1471,Birchgrove,286.0,Very High,Porthamal Gardens,287.3,Moderate,4.0,607.0,70.0,11.5,4.0,Very Low
+W01001849,Cardiff 004A,1552,Whitchurch (Cardiff),997.7,High,Tyla Teg,65.2,Very High,4.5,646.0,53.0,8.2,2.5,Very Low
+W01001850,Cardiff 012C,1904,Rhiwbina,385.6,Very High,Beulah Road Shops,197.5,High,4.5,786.0,75.0,9.5,2.5,Very Low
+W01001851,Cardiff 012D,1544,Rhiwbina,307.9,Very High,Caedelyn Road,316.4,Moderate,4.0,709.0,125.0,17.6,4.0,Very Low
+W01001852,Cardiff 004B,1869,Rhiwbina,2237.3,Low,Bassetts Field,819.0,Very Low,1.5,739.0,46.0,6.2,5.5,Moderate
+W01001853,Cardiff 004C,1608,Birchgrove,1125.0,Moderate,Heol Uchaf Spar,142.7,High,3.5,754.0,116.0,15.4,4.5,Low
+W01001854,Cardiff 004D,1521,Rhiwbina,828.3,High,Heol Llanishen Fach,69.6,Very High,4.5,796.0,160.0,20.1,4.5,Low
+W01001855,Cardiff 042A,1780,Ninian Park,604.0,High,Smeaton Street,106.8,High,4.0,670.0,295.0,44.0,7.0,High
+W01001856,Cardiff 042B,1720,Cardiff Central,524.3,High,Beauchamp Street,90.0,Very High,4.5,685.0,344.0,50.2,6.5,High
+W01001857,Cardiff 042C,2101,Ninian Park,488.3,Very High,Wellington Street,50.4,Very High,5.0,904.0,435.0,48.1,6.0,Moderate
+W01001858,Cardiff 034A,1590,Cathays,1696.1,Moderate,Llandaff Fields,350.1,Moderate,3.0,855.0,262.0,30.6,7.0,High
+W01001859,Cardiff 034B,1508,Ninian Park,1098.8,Moderate,Conway Road,131.0,High,3.5,772.0,182.0,23.6,5.5,Moderate
+W01001860,Cardiff 034C,1658,Ninian Park,875.1,High,Wyndham Road,36.8,Very High,4.5,776.0,188.0,24.2,4.5,Low
+W01001861,Cardiff 034D,1540,Ninian Park,1046.1,Moderate,Talbot Street,35.0,Very High,4.0,746.0,221.0,29.6,5.0,Low
+W01001862,Cardiff 042D,1860,Cardiff Central,832.9,High,Despenser Gardens,163.5,High,4.0,759.0,363.0,47.8,7.0,High
+W01001863,Cardiff 022A,1505,Cardiff Queen Street,3981.6,Very Low,Caeglas Road,142.8,High,2.5,644.0,129.0,20.0,5.5,Moderate
+W01001864,Cardiff 022B,1480,Heath High Level,3586.4,Very Low,Ty Fry Road,106.0,High,2.5,631.0,99.0,15.7,5.5,Moderate
+W01001865,Cardiff 022C,1292,Cardiff Queen Street,3590.5,Very Low,Lamby Way Depot,107.4,High,2.5,517.0,54.0,10.4,5.5,Moderate
+W01001866,Cardiff 016A,1577,Heath High Level,4473.4,Very Low,Trowbridge Road,197.3,High,2.5,666.0,163.0,24.5,6.5,High
+W01001867,Cardiff 016B,1416,Heath High Level,4392.8,Very Low,St Hilary Church,84.3,Very High,3.0,545.0,150.0,27.5,6.0,Moderate
+W01001868,Cardiff 022D,1521,Heath High Level,4032.7,Very Low,Manorbier Cres,74.5,Very High,3.0,599.0,145.0,24.2,6.0,Moderate
+W01001869,Cardiff 038A,1383,Cardiff Queen Street,1643.9,Moderate,Wilson Street,53.7,Very High,4.0,619.0,194.0,31.3,6.0,Moderate
+W01001870,Cardiff 037A,1449,Cardiff Queen Street,1770.8,Moderate,Swinton Street,163.5,High,3.5,632.0,185.0,29.3,5.5,Moderate
+W01001871,Cardiff 037B,1646,Cardiff Queen Street,2312.6,Low,Minton Court,123.4,High,3.0,687.0,290.0,42.2,8.0,Very High
+W01001872,Cardiff 038B,1597,Cardiff Queen Street,1274.4,Moderate,St Saviours,52.1,Very High,4.0,695.0,247.0,35.5,6.0,Moderate
+W01001873,Cardiff 038C,1831,Cardiff Queen Street,1440.6,Moderate,Janet Street,183.8,High,3.5,799.0,321.0,40.2,7.5,Very High
+W01001874,Cardiff 038D,1541,Cardiff Bay,1242.7,Moderate,Ocean Way Business Park,76.1,Very High,4.0,750.0,396.0,52.8,7.0,High
+W01001876,Cardiff 037D,1628,Cardiff Queen Street,2123.0,Low,Kenmuir Road,67.4,Very High,3.5,655.0,255.0,38.9,6.5,High
+W01001877,Cardiff 011A,1831,Llanishen,6176.5,Very Low,Willow Grove,197.6,High,2.5,816.0,110.0,13.5,5.5,Moderate
+W01001878,Cardiff 011B,1590,Llanishen,5659.2,Very Low,Bishop Childs,103.7,High,2.5,625.0,108.0,17.3,5.5,Moderate
+W01001879,Cardiff 013A,1905,Heath High Level,5515.9,Very Low,Coleford Drive,170.6,High,2.5,796.0,245.0,30.8,7.5,Very High
+W01001880,Cardiff 013B,1647,Heath High Level,6055.8,Very Low,Willowbrook School,243.7,High,2.5,612.0,189.0,30.9,7.5,Very High
+W01001881,Cardiff 013C,1473,Heath High Level,5096.0,Very Low,Llaneirwg Way,142.9,High,2.5,655.0,221.0,33.7,7.5,Very High
+W01001882,Cardiff 011C,1754,Heath High Level,6821.0,Very Low,Maes-Y-Crochan,423.7,Moderate,2.0,758.0,87.0,11.5,6.0,Moderate
+W01001883,Cardiff 016C,1658,Heath High Level,4964.0,Very Low,Abergele Close,98.2,Very High,3.0,698.0,280.0,40.1,8.0,Very High
+W01001884,Cardiff 013D,1443,Heath High Level,5710.7,Very Low,Coleford Drive,231.0,High,2.5,525.0,171.0,32.6,7.5,Very High
+W01001885,Cardiff 011D,2609,Cardiff Queen Street,5509.2,Very Low,Wentloog Business Park,132.0,High,2.5,998.0,155.0,15.5,5.5,Moderate
+W01001886,Cardiff 016D,1320,Heath High Level,4924.9,Very Low,Brynbala Way,101.2,High,2.5,528.0,189.0,35.8,7.5,Very High
+W01001887,Cardiff 020A,1622,Llandaf,410.6,Very High,Clos Newydd,166.9,High,4.5,616.0,50.0,8.1,2.5,Very Low
+W01001888,Cardiff 010A,1657,Coryton,713.6,High,Forest Farm Road,202.2,High,4.0,689.0,83.0,12.0,4.0,Very Low
+W01001889,Cardiff 020B,1457,Rhiwbina,923.6,High,Manor Rise,259.1,Moderate,3.5,702.0,151.0,21.5,5.5,Moderate
+W01001890,Cardiff 021D,1572,Birchgrove,1427.6,Moderate,The Philog,88.0,Very High,4.0,606.0,106.0,17.5,4.0,Very Low
+W01001891,Cardiff 020C,1631,Llandaf,663.3,High,Plas Tynewdd,56.4,Very High,4.5,733.0,175.0,23.9,4.5,Low
+W01001892,Cardiff 020D,1434,Llandaf,1296.8,Moderate,Ararat Church,276.2,Moderate,3.0,599.0,73.0,12.2,5.0,Low
+W01001893,Cardiff 010B,1846,Taffs Well,1476.1,Moderate,Catherine Drive,485.6,Moderate,3.0,800.0,143.0,17.9,5.0,Low
+W01001894,Cardiff 010C,1522,Coryton,270.7,Very High,Hollybush Inn,106.7,High,4.5,641.0,77.0,12.0,3.5,Very Low
+W01001895,Cardiff 010D,1633,Coryton,645.4,High,Beech House,313.2,Moderate,3.5,840.0,306.0,36.4,6.5,High
+W01001896,Cardiff 020E,1446,Whitchurch (Cardiff),440.6,Very High,Whitchurch Library,201.3,High,4.5,601.0,84.0,14.0,3.5,Very Low
+W01001922,Cardiff 032E,2013,Cathays,304.2,Very High,Salisbury Road,64.3,Very High,5.0,407.0,183.0,45.0,6.0,Moderate
+W01001940,Cardiff 048A,1049,Cardiff Bay,1905.4,Moderate,Roath Lock PS,1042.3,Very Low,2.0,667.0,203.0,30.4,8.0,Very High
+W01001942,Cardiff 049B,1595,Cardiff Bay,787.7,High,Pomeroy Street,344.4,Moderate,3.5,777.0,304.0,39.1,6.5,High
+W01001943,Cardiff 048B,1197,Cardiff Bay,892.4,High,Barrage Walkway PU,182.3,High,4.0,647.0,212.0,32.8,6.0,Moderate
+W01001944,Cardiff 048C,1178,Cardiff Bay,509.0,High,Barquentine Place,66.4,Very High,4.5,626.0,173.0,27.6,4.5,Low
+W01001946,Cardiff 049C,1328,Grangetown (Cardiff),1085.7,Moderate,Channel View Flats,112.3,High,3.5,666.0,239.0,35.9,6.5,High
+W01001947,Cardiff 048E,1732,Cogan,1192.6,Moderate,Dunleavy Drive,297.3,Moderate,3.0,951.0,199.0,20.9,6.0,Moderate
+W01001948,Cardiff 006E,2291,Radyr,825.5,High,Ty Gwyn,471.8,Moderate,3.5,891.0,60.0,6.7,3.5,Very Low
+W01001949,Cardiff 005F,1300,Birchgrove,238.7,Very High,Llys Enfys,67.4,Very High,5.0,680.0,189.0,27.8,4.0,Very Low
+W01001950,Cardiff 049D,1172,Cardiff Bay,400.7,Very High,Dumballs Road Bottom,97.9,Very High,5.0,597.0,155.0,26.0,4.0,Very Low
+W01001951,Cardiff 049E,1520,Cardiff Queen Street,710.9,High,Hanover Hotel,93.8,Very High,4.5,501.0,156.0,31.1,5.5,Moderate
+W01001952,Cardiff 049F,1884,Cardiff Central,378.9,Very High,Dumballs Road Top,135.3,High,4.5,644.0,226.0,35.1,5.5,Moderate
+W01001953,Cardiff 005G,1512,Birchgrove,726.9,High,Government Buildings,108.6,High,4.0,637.0,128.0,20.1,5.0,Low
+W01001954,Cardiff 006F,1516,Radyr,469.9,Very High,Danybryn,135.0,High,4.5,639.0,81.0,12.7,3.5,Very Low
+W01002016,Cardiff 003E,1225,Llanishen,4913.7,Very Low,Tyrwinch Road,650.1,Low,1.5,536.0,27.0,5.0,5.5,Moderate
+W01002017,Cardiff 003F,1437,Llanishen,4064.5,Very Low,Church Road 3,100.7,High,2.5,596.0,84.0,14.1,5.5,Moderate
+W01002018,Cardiff 003G,1547,Llanishen,3436.0,Very Low,Asda,237.6,High,2.5,566.0,24.0,4.2,4.5,Low
+W01002019,Cardiff 032H,2629,Cathays,550.1,High,Law Courts RJ,45.1,Very High,4.5,1150.0,759.0,66.0,6.5,High
+W01002020,Cardiff 037E,1565,Cardiff Queen Street,2686.6,Low,De Havilland Road,114.4,High,3.0,625.0,180.0,28.8,6.0,Moderate
+W01002021,Cardiff 037F,1499,Cardiff Queen Street,2449.3,Low,Mercia Road,270.7,Moderate,2.5,651.0,145.0,22.3,6.5,High
+W01002022,Cardiff 040F,1242,Waun-gron Park,1018.3,Moderate,Victoria Park,261.7,Moderate,3.0,555.0,71.0,12.8,5.0,Low
+W01002023,Cardiff 040G,1813,Ninian Park,901.7,High,Fitzalan School,210.4,High,4.0,689.0,137.0,19.9,4.0,Very Low
+W01002024,Cardiff 048F,1118,Cogan,1296.3,Moderate,Prospect Place,411.7,Moderate,3.0,701.0,153.0,21.8,6.0,Moderate
+W01002025,Cardiff 048G,1114,Cogan,994.6,High,Cardiff Ice Rink,455.1,Moderate,3.5,628.0,128.0,20.4,5.5,Moderate
